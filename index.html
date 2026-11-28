@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DanDDee Hub</title>
+<meta name="description" content="DanDDee Hub: kids' language and sound learning. Word Passport phrases and songs in 11 languages, Word Songs, and see-and-hear science pages.">
+<style>
+/* VOICE: friendly, kid-and-parent clear
+   IDEA: a passport cover with stamped doors to each learning page
+   PICTURE: a big stamp row of language greetings above the cards
+   COLOUR and TYPE: Word Passport's own palette (sky, sun, tomato, mint on soft blue), system fonts, offline
+   LAYOUT: title and stamps, then two big cards, then a short "more to explore" row */
+:root{color-scheme:light dark;--bg:light-dark(#EEF5FF,#0f1522);--paper:light-dark(#fff,#18203a);--ink:light-dark(#18223B,#eef2fb);--muted:light-dark(#5A6684,#a5b0c8);--line:light-dark(#D5E0F2,#2a3554);--sun:#FFC23D;--tomato:#F2553F;--mint:#16A889;--sky:#2F7BEA}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:clamp(22px,4vw,48px) max(4vw,16px) 48px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(34px,6vw,52px)/1.05 system-ui,sans-serif;margin:0}
+.sub{color:var(--muted);margin:8px 0 0;max-width:60ch}
+.stamps{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 28px}
+.stamps span{border:3px dashed var(--c);color:var(--c);border-radius:14px;padding:8px 14px;font-weight:800;font-size:clamp(17px,2.4vw,22px);transform:rotate(var(--r));background:var(--paper)}
+.cards{display:grid;gap:18px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+a.card{display:block;background:var(--paper);border:2px solid var(--line);border-radius:20px;padding:22px;color:inherit;text-decoration:none;box-shadow:0 3px 0 rgba(24,34,59,.14)}
+a.card:hover,a.card:focus-visible{border-color:var(--sky);outline:none}
+.card .tag{display:inline-block;background:var(--sun);color:#18223B;font-weight:700;font-size:14px;border-radius:999px;padding:3px 12px}
+.card h2{font:800 28px/1.15 system-ui,sans-serif;margin:12px 0 6px}
+.card p{margin:0 0 12px;color:var(--muted)}
+.card .go{font-weight:800;color:var(--sky)}
+h3{font-size:19px;margin:34px 0 10px}
+.more{display:flex;flex-wrap:wrap;gap:10px}
+.more a{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px;color:inherit;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+footer{color:var(--muted);font-size:14px;margin-top:36px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>DanDDee Hub</h1>
+      <p class="sub">Learn words, phrases and songs in other languages, and hear how sound and math fit together. Made for kids, with grown-ups welcome.</p>
+    </div>
+    <button id="theme" type="button" aria-label="Toggle light or dark theme">Dark</button>
+  </header>
+
+  <div class="stamps" aria-hidden="true">
+    <span style="--c:var(--tomato);--r:-3deg">Hola</span>
+    <span style="--c:var(--sky);--r:2deg">Bonjour</span>
+    <span style="--c:var(--mint);--r:-1deg">Hallo</span>
+    <span style="--c:#b8860b;--r:3deg">Ciao</span>
+    <span style="--c:var(--tomato);--r:-2deg">Olá</span>
+    <span style="--c:var(--sky);--r:1deg">こんにちは</span>
+    <span style="--c:var(--mint);--r:-3deg">你好</span>
+    <span style="--c:#b8860b;--r:2deg">नमस्ते</span>
+    <span style="--c:var(--tomato);--r:-1deg">Привет</span>
+    <span style="--c:var(--sky);--r:3deg">مرحبا</span>
+  </div>
+
+  <div class="cards">
+    <a class="card" href="word-passport.html">
+      <span class="tag">11 languages</span>
+      <h2>Word Passport</h2>
+      <p>Kids' phrases, whole sentences and word-chord songs in English, Spanish, French, German, Italian, Portuguese, Japanese, Chinese, Hindi, Russian and Arabic.</p>
+      <span class="go">Open my passport &rarr;</span>
+    </a>
+    <a class="card" href="https://mathbeatsstudio.com/word-songs.html">
+      <span class="tag">On Math Beats</span>
+      <h2>Word Songs</h2>
+      <p>The same words turned into chords and songs inside Math Beats Studio, so you can hear a language as music.</p>
+      <span class="go">Play word songs &rarr;</span>
+    </a>
+  </div>
+
+  <h3>More to explore</h3>
+  <nav class="more" aria-label="More learning pages">
+    <a href="https://4in7hld8hum.com/stars.html">Constellation Sound Lab</a>
+    <a href="https://4in7hld8hum.com/wave-family.html">The Wave Family</a>
+    <a href="https://mathbeatsstudio.com/waves.html">Crest and Trough</a>
+    <a href="https://soundquest.dev">Sound Wave Quest</a>
+  </nav>
+
+  <footer>DanDDee Hub · Works offline once opened.</footer>
+</main>
+<script>
+{
+const root=document.documentElement,tb=document.getElementById('theme');
+const dark=()=>root.dataset.theme==='dark'||(!root.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
+try{const t=localStorage.getItem('ddhub-theme');if(t)root.dataset.theme=t}catch(e){}
+const sync=()=>tb.textContent=dark()?'Light':'Dark';
+tb.onclick=()=>{root.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('ddhub-theme',root.dataset.theme)}catch(e){}sync()};
+sync();
+}
+</script>
+</body>
+</html>
